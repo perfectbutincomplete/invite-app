@@ -14,9 +14,8 @@ const config = {
       strict: true
     }),
     
-    // Для деплоя в GitHub Pages под путём /valentine-app
     paths: {
-      base: '/valentine-app'
+      base: '/invite-app'
     },
     
     appDir: 'app'
